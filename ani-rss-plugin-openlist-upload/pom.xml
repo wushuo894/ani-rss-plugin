@@ -10,7 +10,7 @@
     </parent>
 
     <properties>
-        <plugin.version>1.0.0</plugin.version>
+        <plugin.version>1.0.1</plugin.version>
         <minVersion>4.1.0</minVersion>
     </properties>
 
