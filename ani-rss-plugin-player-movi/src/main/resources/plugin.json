@@ -1,0 +1,14 @@
+{
+  "id": "ani-rss-plugin-player-movi",
+  "name": "Movi 在线播放器",
+  "author": "wushuo894",
+  "description": "基于 movi-player 与 libass (jassub) 的网页在线播放器插件，内置思源黑体 CJK 字体，支持 MKV / HEVC / ASS 双语与特效字幕离线直接渲染。",
+  "version": "${plugin.version}",
+  "minVersion": "${minVersion}",
+  "type": "player",
+  "homepage": "https://github.com/wushuo894/ani-rss-plugins",
+  "tags": [
+    "播放器",
+    "官方"
+  ]
+}
