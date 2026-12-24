@@ -49,6 +49,12 @@
         "label": "删除旧的同集文件",
         "type": "switch",
         "default": false
+      },
+      {
+        "key": "openListUploadMultipart",
+        "label": "启用分片上传",
+        "type": "switch",
+        "default": false
       }
     ]
   }
